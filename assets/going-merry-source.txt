@@ -1,0 +1,6 @@
+Image: Going Merry anime still, downloaded 10 December 2026.
+Source page: https://el-blog-de-once-piece.blogspot.com/2012/04/going-merry.html
+Image URL: https://2.bp.blogspot.com/-Y6-wsva-qPo/T4dGUHYMNUI/AAAAAAAACgc/o089rPYLPPo/s1600/Barco%2Bde%2Blos%2BMugiwaras-%2BGoing%2BMerry.png
+One Piece artwork belongs to its respective rights holders. The source page is a third-party repost, not an official publisher.
+Processing: Pillow; crop, 400×180 downsample, slight saturation reduction and contrast adjustment, 24-color median-cut palette, Floyd–Steinberg dithering, 3× nearest-neighbor enlargement.
+No generative image processing was used for this version.
